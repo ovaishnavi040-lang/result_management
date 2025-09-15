@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Result</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #7f92a4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      width: 350px;
+      text-align: center;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .container h2 {
+      margin-bottom: 20px;
+      color: #333;
+      font-size: 22px;
+    }
+
+    .container input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .container input:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 5px rgba(0,123,255,0.4);
+    }
+
+    .container button {
+      width: 95%;
+      padding: 12px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    /* Save Result button */
+    .container button:first-of-type {
+      background: #28a745;
+      color: white;
+    }
+
+    .container button:first-of-type:hover {
+      background: #1e7e34;
+      transform: scale(1.05);
+    }
+
+    /* Back button */
+    .container button:last-of-type {
+      background: #6c757d;
+      color: white;
+    }
+
+    .container button:last-of-type:hover {
+      background: #5a6268;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="add-result">
+    
+    <h2>Add Student Result</h2>
+    <form id="resultForm">
+    <input type="text" id="roll" placeholder="Roll Number">
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="subject" placeholder="Subject">
+    <input type="number" id="marks" placeholder="Marks">
+    <button onclick="addResult()">Save Result</button>
+    
+    </form>
+    <a href="/dashboard"><button type="button">Back</button></a>
+  </div>
+</body>
+</html>
